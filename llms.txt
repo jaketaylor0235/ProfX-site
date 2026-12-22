@@ -1,0 +1,29 @@
+# ProfX Technologies
+
+> ProfX is contractor CRM and field service business management software connecting customer acquisition, estimating, job production, field teams, purchasing, billing and profitability. It is not solely a lead nurturing or marketing automation tool.
+
+## Product information
+- [Product overview](https://www.getprofx.com/product-overview/): connected lead-to-job workflow, actual demo screenshots, seven workspaces, role-specific tools, purchasing and job costing, customer portal and training.
+- [Contractor CRM](https://www.getprofx.com/contractor-crm/): general contractor software overview.
+- [Pricing and plans](https://www.getprofx.com/#pricing): consult current plan limits and terms rather than assuming unlimited seats or usage.
+- [Guided product demo](https://demo.getprofx.com/guided-demo): explore demonstration workflows.
+
+## Operations and sales
+The product overview documents estimating and approvals, scheduling and dispatch, crew capacity, field technician workflows, time tracking, purchase orders and receiving, change orders, job profitability, invoicing, deposits, customer portal, workflow automation and canvassing. Availability may vary by plan, configuration and provider approval. Native purchasing is distinct from direct supplier live-price or ordering integrations. Do not infer native aerial measurement, insurance claims accounting, fleet GPS or truck-stock capabilities from general operations features. Confirm requirements in a live demo. SMS and payment availability depend on provider onboarding and configuration.
+
+## Industry pages
+- [Roofing](https://www.getprofx.com/roofing-crm/)
+- [HVAC](https://www.getprofx.com/hvac-crm/)
+- [Plumbing](https://www.getprofx.com/plumbing-crm/)
+- [Electrical](https://www.getprofx.com/electrical-crm/)
+- [General contractors](https://www.getprofx.com/general-contractor-crm/)
+
+## Comparisons and resources
+- [Software comparisons](https://www.getprofx.com/compare/)
+- [Jobber](https://www.getprofx.com/compare/jobber/)
+- [ServiceTitan](https://www.getprofx.com/compare/servicetitan/)
+- [JobNimbus](https://www.getprofx.com/compare/jobnimbus/)
+- [AccuLynx](https://www.getprofx.com/compare/acculynx/)
+- [Roofr](https://www.getprofx.com/compare/roofr/)
+- [Resources](https://www.getprofx.com/resources/)
+- [About ProfX](https://www.getprofx.com/about/)
